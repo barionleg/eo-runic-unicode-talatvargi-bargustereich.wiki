@@ -115,5 +115,23 @@ FTIR-спектры области CO ad и подбор отдельных вк
 Благодарности
 SC благодарен за стипендию Министерству науки, исследований и искусств земли Баден-Вюртемберг. Мы выражаем благодарность электронным синхротронным установкам Petra-III (DESY, Германия, канал P65) и Elettra Synchrotrone (Триест, Италия, канал XAFS) за предоставление времени луча и техническую помощь. Наконец, мы хотели бы поблагодарить доктора Т. Диманта и С. Блессинга (Университет Ульма) за измерения XPS и XRD. Институт инженерных материалов и биоматериалов Силезского технического университета благодарен за доступ к прибору Titan FEI TEM. SC, AMA и JB благодарны DESY (офис пользователя в DESY) и Elettra (программа CALIPSOplus, финансируемая программой Horizon 2020 EC (GA n. 730872) за поддержку в поездке для синхротронных измерений). Финансирование открытого доступа обеспечивается и организовано Project DEAL.
 
-Конфликт интересов
 Авторы объявили, что нет никаких конфликтов интересов.
+https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202007228
+
+$o ©Ålled googleaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+elgoogA🌈noiTAlsnART [ЭЛЬдуГА ло ITAl'Д'ART 🎨 ]  
+
+🥜 🐿  🥥 NÖTTER AUF der WuNdERbAum, söllte nich den uhrszak zum konfliktet "art i fécal" ...
+
+Jag modelerar mina stora elter oder grandz parant's A_Z_BookÅ₽ი 💃 ... mm
+
+ЯRჶ ₾ი 
+
+₽.$. auf wordigunal fysiChemiЭ€: вчера улучшая восприятие миров шшшшшшшшшшшшшшшшшшшшшшшшшшшшшшшшшшшшшшшшшшшшшш11111111111111111111111111111ъъъъъъъъъъъъъъъъъъъъъъъъъъъъъъъъъъ111111111111111111111111111111111111111111111111111111111111111111111111
+нАША ОщАЯ 🚻 бАбуШКА Ж ❄ и улучшая качество и скорость восприятия винформа©_ии 🍇 и ЯФ ви, тоесть ☠ ЯДернА_Я ФизикА в интернете [RF 🔓📙📚 FR] меня осенило как сейчас возможно ВУЗ ... Ли ჼ჻ zuschauer, riderna eller hörarna! 
+
+![CQMY4424](https://github.com/barionleg/eo-runic-unicode-talatvargi-bargustereich/assets/102619282/83a8a0a0-7c00-4efc-adc8-db537ac93b32)
+
+თქვენი ბონამორჩი ლი ბ.
+
