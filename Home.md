@@ -14,4 +14,10 @@ https://barionleg.github.io/eo-runic-unicode-talatvargi-bargustereich/
 
 
 ᛃᚨᚷ᛫ᚷᛁᛚᛚᚨᚱ᛫ᚱᚢᚾᚾᛟᚱ
-ᛃᚨᚷ᛫ᚷᛁᛚᛚᚨᚱ᛫ᚱᚢჼᛁᚲᛟᛞ
+
+
+![image](https://github.com/user-attachments/assets/f98d5bf5-ce50-4471-b386-9b88b7aae9b0)
+
+
+
+ᛄᚪᚷ᛬ᚷᛁᛚᛚᚪᚱ᛬ᚱᚢჼᛚᛁᚳᚩᛞ
