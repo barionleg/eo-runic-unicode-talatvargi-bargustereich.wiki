@@ -1,5 +1,4 @@
-[Welcome to the eo-runic-unicode-talatvargi-bargustereich wiki!
-](https://github.com/barionleg/eo-runic-unicode-talatvargi-bargustereich/wiki/)
+[Welcome to the eo-runic-unicode-talatvargi-bargustereich wiki!](https://github.com/barionleg/eo-runic-unicode-talatvargi-bargustereich/wiki/)
 
 
 https://barionleg.github.io/eo-runic-unicode-talatvargi-bargustereich/
